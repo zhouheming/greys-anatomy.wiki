@@ -96,7 +96,7 @@ TLS  (threadLocal)
  - 退出:ctrl+c
 
 - 命令示例
- - search-class  检索已加载的符合.*TestApp.*的类的详细信息
+ - search-class
 ```
    ga?>search-class -class .*TestApp.* -is-super false -is-detail true
  	 class info : com.googlecode.greys.test.TestApp
@@ -114,7 +114,7 @@ TLS  (threadLocal)
 		done. classes result: match-class=1;
 ```
 
- - search-method  检索已加载的类名符合.*TestApp.*，方法名符合.*hello.* 的方法的的详细信息
+ - search-method
 ```
  	ga?>search-method -class .*TestApp.* -method .*hello.* -is-detail true 
 		method info : com.googlecode.greys.test.TestApp->helloMethod
@@ -130,7 +130,7 @@ TLS  (threadLocal)
 		done. method result: match-class=1; match-method=1
 ```
 
- - monitor  以10秒为周期，监控方法的调用情况
+ - monitor
 ```
  	ga?>monitor -class .*TestApp.* -method .*hello.* -cycle 10
 		---------------------------------------------------------------
@@ -149,7 +149,7 @@ TLS  (threadLocal)
 		+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
 ```
 	
- - watch   观测符合条件的方法每次调用时传入的第一个参数值的str字段值。
+ - watch
 ```
 		ga?>watch -class .*TestApp.* -method .*hello.* -exp p.parameters[0].str -watch-point before
 		---------------------------------------------------------------
@@ -160,7 +160,7 @@ TLS  (threadLocal)
 		testParameter[0]
 ```
 
- - javascript  检测方法执行前和执行后的信息。
+ - javascript
 ```
 	js脚本,在方法执行前，打印入参对象的str字段。方法执行后打印返回结果
 	function before(p,o,t){
