@@ -20,7 +20,7 @@ greys-anatomy 是一个java进程执行过程中的异常诊断工具。
 - 命令行下载安装：
  - curl -sLk https://raw.github.com/chengtongda/greys-anatomy/master/bin/install.sh|ksh  
 - 手动下载安装（直接解压即可）：
- - http://pan.baidu.com/share/link?shareid=285557&uk=3039715289
+ - http://greys.oss.aliyuncs.com/greys.zip?spm=0.0.0.0.7Ag7vl&file=greys.zip
 
 ## 入门
 - 启动
