@@ -81,3 +81,5 @@ done. probe:c-Cnt=2,m-Cnt=2
 1
 ```
 这样，我们看到了每次执行executePlus方法时，传入的参数。 其中表达式 p.parameters[0].count 表示了该方法被调用时的第一个参数的count字段。 （注意：exp参数为需要观测的表达式，该表达式为js表达式。可以怎么用你懂得^_^）
+
+ - 其他样例 [monitor详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Monitor-Command) [watch详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Watch-Command)  [javascript详细样例](https://github.com/chengtongda/greys-anatomy/wiki/JavaScript-Command)
