@@ -85,3 +85,47 @@ executePlus: 6
 executePlus: 2
 ```
 通过javascript命令将executeplus和sub方法名及参数都打印了出来，这样我们就能实时看到每次随机加减的数到底是多少了
+
+    2.javascript还带有一个特殊的全局Map，他可以帮你记录每次方法调用过程中你的脚本中需要共享的参数。
+    例如，我们可以统计，10次executePlus方法执行后，总共加了几。这需要把每次的参数累加起来。
+    ok，先看看js脚本
+```
+function create(o,t){
+	t.put('plusCount',0);
+	t.put('count',0);
+}
+function finished(p,o,t){    
+        o.println('input count='+p.parameters[0].count+'\n');
+        var count = parseInt(t.get('plusCount')) + parseInt(p.parameters[0].count);
+	    t.put('plusCount',count);
+        if(t.get('count') > 9){
+		o.println('this 10th plus count = '+t.get("plusCount")+'\n');
+	        t.put('count',0);
+                t.put('plusCount',0);
+        }else{
+                t.put('count',parseInt(t.get('count'))+parseInt(1));
+        }
+}
+```
+这个脚本实现了javascript命令的两个接口，create和finished。 
+create则是任务创建时执行的。我们看到，这里先将t这个map里放入两个初始值，一个是累加的数，另一个是方法执行次数。 
+finished方法在方法执行结束后执行，里面对plusCount进行了累加。
+```
+ga?>javascript -class .*GreysCase.* -method .*executePlus.* -file /home/jiangyi/greys.js
+---------------------------------------------------------------
+done. probe:c-Cnt=2,m-Cnt=1
+input count=6
+input count=0
+input count=4
+input count=7
+input count=5
+input count=5
+input count=7
+input count=3
+input count=6
+input count=3
+input count=6
+this 10th plus count = 52.0
+```
+通过javascript命令执行了我们的js脚本之后，可以看到数次调用之后，打印了每次的参数，并且算出了总的加数。
+利用这个全局map，你是不是觉得自己手上又多了把神器？
