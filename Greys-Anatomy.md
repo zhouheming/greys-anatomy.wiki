@@ -129,7 +129,7 @@ TLS  (threadLocal)
 		done. method result: match-class=1; match-method=1
 ```
 
- - monitor
+ - monitor  [详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Monitor-Command)
 ```
  	ga?>monitor -class .*TestApp.* -method .*hello.* -cycle 10
 		---------------------------------------------------------------
@@ -148,7 +148,7 @@ TLS  (threadLocal)
 		+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
 ```
 	
- - watch
+ - watch  [详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Watch-Command)
 ```
 		ga?>watch -class .*TestApp.* -method .*hello.* -exp p.parameters[0].str -watch-point before
 		---------------------------------------------------------------
