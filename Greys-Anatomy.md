@@ -102,12 +102,12 @@ TLS  (threadLocal)
  	 class info : com.googlecode.greys.test.TestApp
 		 ---------------------------------------------------------------
 			code-source : /home/jiangyi/workspace/test.jar
-				   name : com.googlecode.greys.test.TestApp
+			       name : com.googlecode.greys.test.TestApp
 			simple-name : TestApp
 			   modifier : public
 			 annotation : 
 			 interfaces :     super-class : java.lang.Object
-		   class-loader : sun.misc.Launcher$AppClassLoader@11b86e7
+		       class-loader : sun.misc.Launcher$AppClassLoader@11b86e7
 							`-->sun.misc.Launcher$ExtClassLoader@35ce36
 
 		---------------------------------------------------------------
@@ -120,12 +120,11 @@ TLS  (threadLocal)
 		method info : com.googlecode.greys.test.TestApp->helloMethod
 		---------------------------------------------------------------
 		declaring-class : com.googlecode.greys.test.TestApp
-			   modifier : public
-				   name : helloMethod
-			 annotation : 
-			return-type : void
-				 params : com.googlecode.greys.test.TestApp
-
+		       modifier : public
+		           name : helloMethod
+	             annotation : 
+		    return-type : void
+		         params : com.googlecode.greys.test.TestApp
 		---------------------------------------------------------------
 		done. method result: match-class=1; match-method=1
 ```
