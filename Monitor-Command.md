@@ -120,4 +120,4 @@ done. probe:c-Cnt=1,m-Cnt=2
 ```
 通过命令，我们看到了CalculateData这个对象每10秒钟被实例化的次数，每10秒次数都不同。
 
- - 其他样例 [monitor详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Monitor-Command) [watch详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Watch-Command)  [javascript详细样例](https://github.com/chengtongda/greys-anatomy/wiki/JavaScript-Command)
+ - 其他样例 [watch详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Watch-Command)  [javascript详细样例](https://github.com/chengtongda/greys-anatomy/wiki/JavaScript-Command)
