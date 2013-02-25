@@ -81,7 +81,7 @@ Advice
    |-Throwable throwException   (抛出异常)
 ```
 ```
-OutPut
+OutPut 输出器
    |-println(String msg)   (打印)
 ```
 ```
