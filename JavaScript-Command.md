@@ -130,4 +130,6 @@ this 10th plus count = 52.0
 通过javascript命令执行了我们的js脚本之后，可以看到数次调用之后，打印了每次的参数，并且算出了总的加数。
 利用这个全局map，你是不是觉得自己手上又多了把神器？
 
+   3. javascript命令支持的接口中，还有一个参数TLS，该参数封装了一个Threadlocal。 Threadlocal大家并不陌生，他提供了线程局部变量。我们在编写供命令使用的js脚本时也可以使用这个参数。当然你必须非常了解自己所监控的程序的内部线程设计。才能灵活的使用它。
+
  - 其他样例 [monitor详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Monitor-Command) [watch详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Watch-Command)
