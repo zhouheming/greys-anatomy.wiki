@@ -163,10 +163,10 @@ TLS  (threadLocal)
  - javascript  [详细样例](https://github.com/chengtongda/greys-anatomy/wiki/JavaScript-Command)
 ```
 	js脚本,在方法执行前，打印入参对象的str字段。方法执行后打印返回结果
-	function before(p,o,m){
+	function before(p,o,m,t){
 		o.println('this is before function:firstParameterStr='+p.parameters[0].str+'\n');
 	}
-	function finished(p,o,m){
+	function finished(p,o,m,t){
 		o.println('this is finished function:returnObj='+p.returnObj+'\n');
 	} 
 ```
