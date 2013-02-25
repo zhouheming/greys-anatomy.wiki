@@ -69,7 +69,7 @@ public class GreysCase {
 
     我们现在需要观察execute方法时，加了哪些数，减了哪些数。首先需要准备javascript脚本。
 ```
-function before(p,o,m){
+function before(p,o,m,t){
 	o.println(p.target.targetBehavior.name+': '+p.parameters[0].count+'\n');
 }
 ```
@@ -90,11 +90,11 @@ executePlus: 2
     例如，我们可以统计，10次executePlus方法执行后，总共加了几。这需要把每次的参数累加起来。
     ok，先看看js脚本
 ```
-function create(o,m){
+function create(o,m,t){
 	m.put('plusCount',0);
 	m.put('count',0);
 }
-function finished(p,o,m){    
+function finished(p,o,m,t){    
         o.println('input count='+p.parameters[0].count+'\n');
         var count = parseInt(m.get('plusCount')) + parseInt(p.parameters[0].count);
 	    m.put('plusCount',count);
