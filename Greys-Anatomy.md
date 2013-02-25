@@ -112,18 +112,17 @@ TLS  (threadLocal)
 ```
    ga?>search-class -class .*TestApp.* -is-super false -is-detail true
  	 class info : com.googlecode.greys.test.TestApp
-		 ---------------------------------------------------------------
-			code-source : /home/jiangyi/workspace/test.jar
-			       name : com.googlecode.greys.test.TestApp
-			simple-name : TestApp
-			   modifier : public
-			 annotation : 
-			 interfaces :     
-                        super-class : java.lang.Object
-		       class-loader : sun.misc.Launcher$AppClassLoader@11b86e7
-							`-->sun.misc.Launcher$ExtClassLoader@35ce36
-
-		---------------------------------------------------------------
+	---------------------------------------------------------------
+		code-source : /home/jiangyi/workspace/test.jar
+		       name : com.googlecode.greys.test.TestApp
+		simple-name : TestApp
+		   modifier : public
+		 annotation : 
+		 interfaces :     
+                super-class : java.lang.Object
+	       class-loader : sun.misc.Launcher$AppClassLoader@11b86e7
+						`-->sun.misc.Launcher$ExtClassLoader@35ce36
+	---------------------------------------------------------------
 		done. classes result: match-class=1;
 ```
 
@@ -145,31 +144,31 @@ TLS  (threadLocal)
  - monitor  [详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Monitor-Command)
 ```
  	ga?>monitor -class .*TestApp.* -method .*hello.* -cycle 10
-		---------------------------------------------------------------
-		done. probe:c-Cnt=1,m-Cnt=1
+	---------------------------------------------------------------
+	done. probe:c-Cnt=1,m-Cnt=1
 
-		+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
-		|           timestamp |                             class |    behavior | total | success | fail |   rt | fail-rate |
-		+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
-		| 2013-02-19 23:46:22 | com.googlecode.greys.test.TestApp | helloMethod |     5 |       5 |    0 | 0.00 |     0.00% |
-		+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
+	+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
+	|           timestamp |                             class |    behavior | total | success | fail |   rt | fail-rate |
+	+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
+	| 2013-02-19 23:46:22 | com.googlecode.greys.test.TestApp | helloMethod |     5 |       5 |    0 | 0.00 |     0.00% |
+	+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
 
-		+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
-		|           timestamp |                             class |    behavior | total | success | fail |   rt | fail-rate |
-		+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
-		| 2013-02-19 23:46:32 | com.googlecode.greys.test.TestApp | helloMethod |    12 |      12 |    0 | 0.00 |     0.00% |
-		+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
+	+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
+	|           timestamp |                             class |    behavior | total | success | fail |   rt | fail-rate |
+	+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
+	| 2013-02-19 23:46:32 | com.googlecode.greys.test.TestApp | helloMethod |    12 |      12 |    0 | 0.00 |     0.00% |
+	+---------------------+-----------------------------------+-------------+-------+---------+------+------+-----------+
 ```
 	
  - watch  [详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Watch-Command)
 ```
-		ga?>watch -class .*TestApp.* -method .*hello.* -exp p.parameters[0].str -watch-point before
-		---------------------------------------------------------------
-		done. probe:c-Cnt=1,m-Cnt=1
+	ga?>watch -class .*TestApp.* -method .*hello.* -exp p.parameters[0].str -watch-point before
+	---------------------------------------------------------------
+	done. probe:c-Cnt=1,m-Cnt=1
 
-		helloworld!
-		hellogreys
-		testParameter[0]
+	helloworld!
+	hellogreys
+	testParameter[0]
 ```
 
  - javascript  [详细样例](https://github.com/chengtongda/greys-anatomy/wiki/JavaScript-Command)
