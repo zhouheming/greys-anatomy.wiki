@@ -61,8 +61,8 @@ greys-anatomy 是一个java进程执行过程中的异常诊断工具。
         参数：-class  需要观测的方法的类名称 -method 需要观测的方法名称 -file  js脚本路径
         
             支持接口（只需在js脚本中实现这些接口即可）：
-                before/success/exception/finished/   入参：Advice p,Output output,Map m
-                create/destory    入参：Output output,Map m				
+                before/success/exception/finished/   入参：Advice p,Output output,Map m,TLS t
+                create/destory    入参：Output output,Map m,TLS t				
 
  - 通用参数: -o 输出结果重定向
 
@@ -83,6 +83,12 @@ Advice
 ```
 OutPut
    |-println(String msg)   (打印)
+```
+```
+TLS  (threadLocal)
+  |-put(String key,Object value)
+  |
+  |-get(String key)
 ```
 
 - 快捷键
