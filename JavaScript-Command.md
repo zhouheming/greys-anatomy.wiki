@@ -97,7 +97,7 @@ function create(o,m,t){
 function finished(p,o,m,t){    
         o.println('input count='+p.parameters[0].count+'\n');
         var count = parseInt(m.get('plusCount')) + parseInt(p.parameters[0].count);
-	    m.put('plusCount',count);
+	m.put('plusCount',count);
         if(m.get('count') > 9){
 		o.println('this 10th plus count = '+m.get("plusCount")+'\n');
 	        m.put('count',0);
