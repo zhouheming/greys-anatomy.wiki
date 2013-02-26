@@ -36,8 +36,8 @@ Greys-Anatomy最有利的武器是他的JavaScript脚本扩展，能让你在感
 ## 入门
 - 启动
 
-    ./greys -pid 9999 -port 3658
-  - 参数：-pid 代理进程id 
+    ./greys -pid 9999 -port 3658  
+  - 参数：-pid 代理进程id （当前登录用户必须具有操作这个进程的权限才行^_^）
          -port 链接端口号（默认3658）	
 
 - 命令
