@@ -191,6 +191,18 @@ TLS  (threadLocal)
 	this is finished function:returnObj=world!
 ```
 
+ - jstack  [详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Jstack-Command)
+```
+	ga?>jstack -class .*CalculateData -method getCount
+	---------------------------------------------------------------
+	done. probe:c-Cnt=1,m-Cnt=1
+
+	Thread Info:main
+	    at GreysCase$CalculateData.getCount(GreysCase.java:-1)
+	    at GreysCase.executePlus(GreysCase.java:8)
+	    at GreysCase.main(GreysCase.java:54)
+```
+
 ## 吐槽反馈
 - 文档看不懂啊，有木有！
 - 功能不完善啊，有木有！
