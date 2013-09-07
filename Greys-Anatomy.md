@@ -203,6 +203,8 @@ TLS  (threadLocal)
 	    at GreysCase.main(GreysCase.java:54)
 ```
 
+ - profiler  [详细样例](https://github.com/chengtongda/greys-anatomy/wiki/Profiler-Command)
+
 ## 吐槽反馈
 - 文档看不懂啊，有木有！
 - 功能不完善啊，有木有！
