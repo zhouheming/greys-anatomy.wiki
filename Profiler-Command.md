@@ -118,7 +118,7 @@ Thread Info:HSFBizProcessor-thread-2052
 ```
 是不是很眼熟，没错，在JProfiler等收费软件中你曾经见识过他们，这里你将可以通过命令就能打印出指定调用路径。
 命令
-ga?>profiler -class com\\.ibatis\\..* -method .* -probe-class .*LogisticsOrderServiceImpl -probe-method queryLogisticsOrderById -cost 10
+ga?>profiler -class com\\\\.ibatis\\\\..* -method .* -probe-class .*LogisticsOrderServiceImpl -probe-method queryLogisticsOrderById -cost 10
 
 命令详解：
 -probe-class/-probe-method参数：观察入口。比如我这里有一个业务系统调用
