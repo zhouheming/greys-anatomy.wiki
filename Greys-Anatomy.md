@@ -30,7 +30,7 @@ Greys-Anatomy最有利的武器是他的JavaScript脚本扩展，能让你在感
     
 ## 安装
 - 命令行下载安装：
- - curl -sLk https://raw.github.com/chengtongda/greys-anatomy/master/bin/install.sh|ksh  
+ - curl -sLk http://greys.oss-cn-hangzhou.aliyuncs.com/install.sh|ksh  
 - [手动下载](http://greys.oss.aliyuncs.com/greys.zip?file=greys.zip)
 
 ## 入门
