@@ -211,7 +211,7 @@ TLS  (threadLocal)
 - 发现一坨bug啊，有木有！
 - 我有好想法好建议啊，有木有！
 - 我佛慈悲，吐槽之后请反馈给我^_^~ 
-- mailTo: jiangyi.ctd@taobao.com/chengtongda@gmail.com
+- mailTo: chengtongda@gmail.com
 
 ## 温馨提示
   greys暂时不支持windows操作系统，请在linux/mac下使用
